@@ -1,0 +1,71 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+.main {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  background-color: hsl(0, 0%, 85%);
+}
+
+.calculator {
+  text-align: center;
+  align-items: center;
+  background-color: hsl(0, 0%, 0%);
+  height: auto;
+  max-width: 400px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.input {
+  width: 100%;
+  padding: 20px;
+  font-size: 5rem;
+  font-weight: 600;
+  text-align: left;
+  border: none;
+  color: white;
+  background-color: hsl(0, 0%, 20%);
+}
+
+button {
+  width: 70px;
+  height: 70px;
+  padding: 5px;
+  background: hsl(0, 100%, 60%);
+  margin: 10px;
+  border-radius: 50px;
+  color: white;
+  font-size: 3rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button.sign {
+    background-color: hsl(16, 100%, 50%);
+}
+button.sign:hover {
+    background-color: hsl(16, 100%, 60%);
+}
+button.sign:active {
+    background-color: hsl(16, 100%, 70%);
+}
+
+.keys {
+    justify-content: center;
+  padding: 25px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+button:hover {
+  background: hsl(0, 100%, 70%);
+}
+
+button:active {
+     background: hsl(0, 100%, 80%);
+}
